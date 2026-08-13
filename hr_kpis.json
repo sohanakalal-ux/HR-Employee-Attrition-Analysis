@@ -1,0 +1,27 @@
+{
+  "total_employees": 1470,
+  "attrition_count": 237,
+  "attrition_rate_pct": 16.12,
+  "avg_age": 36.9,
+  "avg_monthly_income": 6503.0,
+  "avg_years_at_company": 7.0,
+  "avg_job_satisfaction": 2.73,
+  "overtime_attrition_rate_pct": 30.53,
+  "no_overtime_attrition_rate_pct": 10.44,
+  "attrition_by_department": {
+    "Human Resources": 19.05,
+    "Research & Development": 13.84,
+    "Sales": 20.63
+  },
+  "best_model": "Logistic Regression",
+  "best_model_roc_auc": 0.7983,
+  "best_model_accuracy": 0.7517,
+  "best_model_f1": 0.4427,
+  "top_5_features": [
+    "MonthlyIncome",
+    "Age",
+    "TotalWorkingYears",
+    "YearsAtCompany",
+    "DailyRate"
+  ]
+}

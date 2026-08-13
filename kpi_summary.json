@@ -1,0 +1,74 @@
+{
+  "total_employees": 1470,
+  "attrition_count": 237,
+  "attrition_rate_pct": 16.12,
+  "avg_age": 36.9,
+  "avg_monthly_income": 6503.0,
+  "avg_years_at_company": 7.0,
+  "avg_job_satisfaction": 2.73,
+  "overtime_attrition_rate_pct": 30.53,
+  "no_overtime_attrition_rate_pct": 10.44,
+  "highest_attrition_department": "Sales",
+  "highest_attrition_department_rate_pct": 20.63,
+  "best_model": "Logistic Regression",
+  "best_model_auc": 0.8074,
+  "best_model_accuracy": 0.7517,
+  "top_5_factors_rf": [
+    "MonthlyIncome",
+    "Age",
+    "TotalWorkingYears",
+    "YearsAtCompany",
+    "OverTime"
+  ],
+  "top_5_factors_xgb": [
+    "OverTime",
+    "StockOptionLevel",
+    "JobLevel",
+    "YearsWithCurrManager",
+    "TotalWorkingYears"
+  ],
+  "top_5_factors_permutation": [
+    "OverTime",
+    "YearsSinceLastPromotion",
+    "MaritalStatus",
+    "NumCompaniesWorked",
+    "MonthlyIncome"
+  ],
+  "model_results": {
+    "Logistic Regression": {
+      "Accuracy": 0.7517,
+      "Precision": 0.3673,
+      "Recall": 0.766,
+      "F1 Score": 0.4966,
+      "ROC-AUC": 0.8074
+    },
+    "Random Forest": {
+      "Accuracy": 0.8197,
+      "Precision": 0.35,
+      "Recall": 0.1489,
+      "F1 Score": 0.209,
+      "ROC-AUC": 0.7803
+    },
+    "SVM": {
+      "Accuracy": 0.8095,
+      "Precision": 0.4308,
+      "Recall": 0.5957,
+      "F1 Score": 0.5,
+      "ROC-AUC": 0.804
+    },
+    "XGBoost": {
+      "Accuracy": 0.8401,
+      "Precision": 0.5,
+      "Recall": 0.4043,
+      "F1 Score": 0.4471,
+      "ROC-AUC": 0.7827
+    }
+  },
+  "department_attrition": {
+    "Human Resources": 19.05,
+    "Research & Development": 13.84,
+    "Sales": 20.63
+  },
+  "dataset_records": 1470,
+  "dataset_features": 35
+}
